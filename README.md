@@ -15,7 +15,11 @@ This repository marks the transition from small embedded learning exercises into
 - Use Python as a supporting engineering tool for automation, data analysis, testing, and computer-side robotics tasks
 - Create original projects strong enough for an engineering portfolio and JoyraTech content
 
-## Current Projects — Week of September 7, 2026
+## Project tracker and readiness
+
+[Project evidence tracker](PROJECT_STATUS.md) separates planning documents from physical implementation. The September 2026 roadmap below is retained as the original project plan, not a claim of current completion.
+
+## Planned Projects — September 2026
 
 This week is focused on three planned builds. They are documented now so the design intent, wiring, learning goals, and testing criteria are clear before construction begins. They are **not marked complete until they have been physically built, tested, debugged, and reflected on**.
 
@@ -208,3 +212,8 @@ Major projects should document:
 The embedded-learning phase is complete. The focus now is fewer, larger, more original engineering systems with stronger technical depth and better documentation.
 
 The goal is to move from following examples to designing systems I can explain, modify, troubleshoot, and take ownership of from idea to working prototype.
+
+
+## Portfolio navigation
+
+[Embedded Learning](https://github.com/crashcreeper99/Embedded-learning) · [Joyratech Innovation Lab](https://github.com/crashcreeper99/joyratech-innovation-lab-)
